@@ -181,7 +181,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Exo+2:wght@600;700;800&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="styles.css?v=20261209-2">
 <!-- Yandex.Metrika counter -->
 <script type="text/javascript">
    (function(m,e,t,r,i,k,a){m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
@@ -376,22 +376,22 @@
             <h3 class="proof-title">Экономия ~26 млн токенов при выпуске паспорта, инструкции и спецификации</h3>
             <div class="proof-kpi">28,8 млн → ~2–3 млн токенов (-90 %)</div>
           </div>
-          <div class="proof-rows">
-            <div class="proof-row">
-              <span class="proof-row-label">Задача</span>
-              <span class="proof-row-val">Подготовить техпаспорт (9 стр.), инструкцию по эксплуатации (20 стр. с 6 экранами панели оператора) и спецификацию Excel по 21-листовой принципиальной схеме, ТЗ и 8 PDF-счетам поставщиков (76 позиций, 501 401,80 ₽).</span>
+          <div class="proof-body">
+            <div class="proof-box">
+              <div class="proof-box-label">Задача</div>
+              <div class="proof-box-text">Подготовить техпаспорт (9 стр.), инструкцию по эксплуатации (20 стр. с 6 экранами панели оператора) и спецификацию Excel по 21-листовой принципиальной схеме, ТЗ и 8 PDF-счетам поставщиков (76 позиций, 501 401,80 ₽).</div>
             </div>
-            <div class="proof-row">
-              <span class="proof-row-label">Было</span>
-              <span class="proof-row-val">При работе обычным ИИ-агентом без конвейера на объект ушло 28,8 млн входных и 211 тыс. выходных токенов, 227 вызовов инструментов, 56 поштучных проверок PNG-страниц и 68 команд (вручную у инженера ПТО — 1–2 рабочих дня).</span>
+            <div class="proof-box proof-box-before">
+              <div class="proof-box-label">Было</div>
+              <div class="proof-box-text">При работе обычным ИИ-агентом без конвейера на объект ушло 28,8 млн входных и 211 тыс. выходных токенов, 227 вызовов инструментов, 56 поштучных проверок PNG-страниц и 68 команд (вручную у инженера ПТО — 1–2 рабочих дня).</div>
             </div>
-            <div class="proof-row">
-              <span class="proof-row-label">Стало</span>
-              <span class="proof-row-val">Конвейер DocForge из 11 инструментов забирает рутину на Python: 8 счетов (с исключением скрытого дубликата и разбивкой multi-PDF) разбираются за 4,02 с со 100 % сверкой; выжимка ТЗ — 11,7 с (0,24 ₽); сверка 21-листовой схемы (52 позиции + 12 расхождений) — 67,2 с (0,57 ₽); сборка проверенного Excel — 2,2 с.</span>
+            <div class="proof-box proof-box-after">
+              <div class="proof-box-label">Стало</div>
+              <div class="proof-box-text">Конвейер DocForge из 11 инструментов забирает рутину на Python: 8 счетов (с исключением скрытого дубликата и разбивкой multi-PDF) разбираются за 4,02 с со 100 % сверкой; выжимка ТЗ — 11,7 с (0,24 ₽); сверка 21-листовой схемы (52 позиции + 12 расхождений) — 67,2 с (0,57 ₽); сборка проверенного Excel — 2,2 с.</div>
             </div>
-            <div class="proof-row">
-              <span class="proof-row-label">Эффект</span>
-              <span class="proof-row-val">Реальная экономия ~26 млн токенов на комплекте, себестоимость LLM-разбора &lt; 1 ₽ (0,81 ₽), 0 ошибок в формулах и оглавлении, пройдены 22/22 автотеста, потребление в простое 52,5 МБ RAM.</span>
+            <div class="proof-box proof-box-effect">
+              <div class="proof-box-label">Эффект для бизнеса</div>
+              <div class="proof-box-text">Реальная экономия ~26 млн токенов на комплекте, себестоимость LLM-разбора &lt; 1 ₽ (0,81 ₽), 0 ошибок в формулах и оглавлении, пройдены 22/22 автотеста, потребление в простое 52,5 МБ RAM.</div>
             </div>
           </div>
           <div class="proof-foot">
@@ -405,22 +405,22 @@
             <h3 class="proof-title">Живая RAG-база на 13 191 фрагмент: ответ за 5–10 секунд вместо поиска по папкам</h3>
             <div class="proof-kpi">15–40 мин → 5–10 секунд</div>
           </div>
-          <div class="proof-rows">
-            <div class="proof-row">
-              <span class="proof-row-label">Задача</span>
-              <span class="proof-row-val">Объединить накопленную инженерную документацию в единую закрытую базу и автоматически подтягивать стандарты, руководства и прошлые решения перед стартом каждой новой задачи.</span>
+          <div class="proof-body">
+            <div class="proof-box">
+              <div class="proof-box-label">Задача</div>
+              <div class="proof-box-text">Объединить накопленную инженерную документацию в единую закрытую базу и автоматически подтягивать стандарты, руководства и прошлые решения перед стартом каждой новой задачи.</div>
             </div>
-            <div class="proof-row">
-              <span class="proof-row-label">Было</span>
-              <span class="proof-row-val">Нужные уставки, схемы модулей ПЛК, стандарты оформления паспортов и старые заметки приходилось искать вручную по разрозненным PDF, архивам кода и папкам — по 15–40 минут на вопрос, без гарантии актуальности.</span>
+            <div class="proof-box proof-box-before">
+              <div class="proof-box-label">Было</div>
+              <div class="proof-box-text">Нужные уставки, схемы модулей ПЛК, стандарты оформления паспортов и старые заметки приходилось искать вручную по разрозненным PDF, архивам кода и папкам — по 15–40 минут на вопрос, без гарантии актуальности.</div>
             </div>
-            <div class="proof-row">
-              <span class="proof-row-label">Стало</span>
-              <span class="proof-row-val">В ежедневной работе индексируется 69 документов (13 191 фрагмент в Qdrant с квантизацией int8): мануалы ПЛК Siemens и ОВЕН, ГОСТы, стандарты документации, библиотека функциональных блоков IEC 61131-3 ST, регламенты и рабочие дневники. Гибридный поиск (вектор + BM25 + RRF + переранжирование) и автоиндексатор kb-watch держат базу свежей 24/7.</span>
+            <div class="proof-box proof-box-after">
+              <div class="proof-box-label">Стало</div>
+              <div class="proof-box-text">В ежедневной работе индексируется 69 документов (13 191 фрагмент в Qdrant с квантизацией int8): мануалы ПЛК Siemens и ОВЕН, ГОСТы, стандарты документации, библиотека функциональных блоков IEC 61131-3 ST, регламенты и рабочие дневники. Гибридный поиск (вектор + BM25 + RRF + переранжирование) и автоиндексатор kb-watch держат базу свежей 24/7.</div>
             </div>
-            <div class="proof-row">
-              <span class="proof-row-label">Эффект</span>
-              <span class="proof-row-val">Точный ответ со ссылкой на файл и раздел за 5–10 с, подтверждённая релевантность до 0,95–1,00 на точных запросах по модулям и блокам ПЛК, каждая новая работа стартует с опорой на проверенную корпоративную память.</span>
+            <div class="proof-box proof-box-effect">
+              <div class="proof-box-label">Эффект для бизнеса</div>
+              <div class="proof-box-text">Точный ответ со ссылкой на файл и раздел за 5–10 с, подтверждённая релевантность до 0,95–1,00 на точных запросах по модулям и блокам ПЛК, каждая новая работа стартует с опорой на проверенную корпоративную память.</div>
             </div>
           </div>
           <div class="proof-foot">
@@ -434,22 +434,22 @@
             <h3 class="proof-title">Снижение цены целевого действия на Авито на 43 % после первого аудита</h3>
             <div class="proof-kpi">92 ₽ → 52 ₽ (-43 %)</div>
           </div>
-          <div class="proof-rows">
-            <div class="proof-row">
-              <span class="proof-row-label">Задача</span>
-              <span class="proof-row-val">Ежедневно контролировать эффективность 3 рекламных площадок (Яндекс Директ, Яндекс Метрика, Авито Pro) без ручной выгрузки таблиц и своевременно видеть перерасход бюджета.</span>
+          <div class="proof-body">
+            <div class="proof-box">
+              <div class="proof-box-label">Задача</div>
+              <div class="proof-box-text">Ежедневно контролировать эффективность 3 рекламных площадок (Яндекс Директ, Яндекс Метрика, Авито Pro) без ручной выгрузки таблиц и своевременно видеть перерасход бюджета.</div>
             </div>
-            <div class="proof-row">
-              <span class="proof-row-label">Было</span>
-              <span class="proof-row-val">Разрозненные отчёты в трёх кабинетах, ручная проверка ставок раз в несколько дней и завышенная цена целевого действия на Авито до 92 ₽ при недоиспользовании второго объявления.</span>
+            <div class="proof-box proof-box-before">
+              <div class="proof-box-label">Было</div>
+              <div class="proof-box-text">Разрозненные отчёты в трёх кабинетах, ручная проверка ставок раз в несколько дней и завышенная цена целевого действия на Авито до 92 ₽ при недоиспользовании второго объявления.</div>
             </div>
-            <div class="proof-row">
-              <span class="proof-row-label">Стало</span>
-              <span class="proof-row-val">Служба раз в сутки за 1,73 с CPU (0 МБ ОЗУ в простое) собирает статистику всех кабинетов и Метрики, сравнивает срез «вчера против недели» и присылает руководителю готовую сводку и план действий в российский мессенджер MAX.</span>
+            <div class="proof-box proof-box-after">
+              <div class="proof-box-label">Стало</div>
+              <div class="proof-box-text">Служба раз в сутки за 1,73 с CPU (0 МБ ОЗУ в простое) собирает статистику всех кабинетов и Метрики, сравнивает срез «вчера против недели» и присылает руководителю готовую сводку и план действий в российский мессенджер MAX.</div>
             </div>
-            <div class="proof-row">
-              <span class="proof-row-label">Эффект</span>
-              <span class="proof-row-val">Завышенная ставка продвижения снижена с 92 до 52 ₽ (-43 %), запущено второе целевое объявление по ставке 37 ₽, убраны ручные таблицы и пройдены 10/10 автотестов с защищённым режимом --dry-run.</span>
+            <div class="proof-box proof-box-effect">
+              <div class="proof-box-label">Эффект для бизнеса</div>
+              <div class="proof-box-text">Завышенная ставка продвижения снижена с 92 до 52 ₽ (-43 %), запущено второе целевое объявление по ставке 37 ₽, убраны ручные таблицы и пройдены 10/10 автотестов с защищённым режимом --dry-run.</div>
             </div>
           </div>
           <div class="proof-foot">
