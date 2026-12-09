@@ -1,9 +1,9 @@
 (function () {
   'use strict';
 
-  // ymId подключается на Этапе 3 (0 отключает вызовы Метрики до настройки счётчика)
+  // Счётчик Яндекс Метрики для ai.techno-core.pro
   window.TC_CONFIG = window.TC_CONFIG || {
-    ymId: 0,
+    ymId: 114969323,
     leadEndpoint: 'https://api.techno-core.pro/lead'
   };
 
